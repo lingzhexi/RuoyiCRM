@@ -80,8 +80,12 @@ public class TenantRegisterService {
             String tenantDatabaseUsername = tenantDatabase;
             String tenantDatabasePassword = ShortUUID.nextID();
 
+            //创建用户
+            String createUser = "create user '"+tenantDatabaseUsername+"'@'localhost' identified by '"+tenantDatabasePassword+"';";
+            stmt.execute(createUser);
+
             //用户授权
-            String grantSQL = "GRANT select, insert, update, delete ON "+tenantDatabase+".* TO '" + tenantDatabaseUsername + "'@'localhost' IDENTIFIED BY '"+tenantDatabasePassword+"'";
+            String grantSQL = "GRANT select, insert, update, delete ON "+tenantDatabase+".* TO '" + tenantDatabaseUsername + "'@'localhost';";
             stmt.execute(grantSQL);
 
             // 切换到
