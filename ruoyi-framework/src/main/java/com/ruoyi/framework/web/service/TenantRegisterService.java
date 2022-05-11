@@ -14,6 +14,9 @@ import org.apache.ibatis.jdbc.SqlRunner;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 
+import java.io.Reader;
+import java.nio.charset.Charset;
+import java.nio.charset.StandardCharsets;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
@@ -126,7 +129,9 @@ public class TenantRegisterService {
             runner.setErrorLogWriter(null);
             runner.setLogWriter(null);
 
-            runner.runScript(Resources.getResourceAsReader("init-sql-script/rycrm-tenant-sample.sql"));
+            Resources.setCharset(StandardCharsets.UTF_8);//设置字符集,不然中文乱码插入错误
+            Reader reader = Resources.getResourceAsReader("init-sql-script/rycrm-tenant-sample.sql");
+            runner.runScript(reader);
 
             SqlRunner sqlRunner = new SqlRunner(conn);
             String insertSql;
