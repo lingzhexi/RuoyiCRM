@@ -46,12 +46,13 @@ RuoyiCRM基于若依平台二次开发的开源CRM系统，以SaaS方向实现�
 - 演示地址：https://ruoyi.devjd.com
 
 - 管理后台演示地址：https://ruoyiboss.devjd.com (BOSS业务运营支撑系统)
+- 管理后台源码地址：https://gitee.com/jundee/RuoyiCRM-BOSS (BOSS业务运营支撑系统)
 
      **域名没有备案，而免备案服务器资源又有限，api服务放在国内服务器，所以前后端不在相同的网络，速度会有所影响。** 
 
 ## 数据库
 
-1.  首先建立主数据库：rycrm-master，执行rycrm-master.sql脚本
+1.  首先建立主数据库：rycrm-master，执行rycrm-master.sql脚本（BOSS系统中也有相应脚本）
 2.  建立租户数据库（手动）：rycrm-tenant-1与rycrm-tenant-2
 3.  rycrm-master的master_tenant表增加租户的数据库连接信息，rycrm-master.sql里内置了两条记录。
 
