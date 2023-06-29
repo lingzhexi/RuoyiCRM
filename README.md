@@ -72,3 +72,4 @@ RuoyiCRM基于若依平台二次开发的开源CRM系统，以SaaS方向实现�
 
 ## 交流群 
 QQ群： [![加入QQ群](https://img.shields.io/badge/556427333-blue.svg)](https://jq.qq.com/?_wv=1027&k=0vwIveTF) 点击按钮入群。
+QQ群： [![加入QQ群](https://img.shields.io/badge/603813557-blue.svg)](http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=C34a4aRyqqOTLB9VLkgcm93xcMrCi9ex&authKey=cyrXZ4tS%2BLpqIej8tdZPhJNaniEAHxDBhBz%2BK48tME2u%2Fsy6rHNwnYKBKR%2FMBzwn&noverify=0&group_code=603813557) 点击按钮入群。
